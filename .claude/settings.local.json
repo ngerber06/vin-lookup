@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r /home/nathangerber/AndroidStudioProjects/MyApplication/app/src/main/res/mipmap-hdpi /home/nathangerber/AndroidStudioProjects/MyApplication/wear/src/main/res/)",
+      "Bash(cp -r /home/nathangerber/AndroidStudioProjects/MyApplication/app/src/main/res/mipmap-mdpi /home/nathangerber/AndroidStudioProjects/MyApplication/wear/src/main/res/)",
+      "Bash(cp -r /home/nathangerber/AndroidStudioProjects/MyApplication/app/src/main/res/mipmap-xhdpi /home/nathangerber/AndroidStudioProjects/MyApplication/wear/src/main/res/)",
+      "Bash(cp -r /home/nathangerber/AndroidStudioProjects/MyApplication/app/src/main/res/mipmap-xxhdpi /home/nathangerber/AndroidStudioProjects/MyApplication/wear/src/main/res/)",
+      "Bash(cp -r /home/nathangerber/AndroidStudioProjects/MyApplication/app/src/main/res/mipmap-xxxhdpi /home/nathangerber/AndroidStudioProjects/MyApplication/wear/src/main/res/)",
+      "Read(//home/nathangerber/Android/Sdk/platform-tools/**)",
+      "Bash(~/Android/Sdk/platform-tools/adb devices *)",
+      "Bash(./gradlew :app:installDebug *)",
+      "Bash(~/Android/Sdk/platform-tools/adb shell *)",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(git -C /home/nathangerber/AndroidStudioProjects/MyApplication status)"
+    ]
+  }
+}
